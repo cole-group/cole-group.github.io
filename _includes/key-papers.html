@@ -1,0 +1,4 @@
+<h3>Key papers</h3>
+<ul class="pubs">
+{% for p in site.data.publications %}{% if p.theme == include.theme %}{% include publication.html p=p %}{% endif %}{% endfor %}
+</ul>

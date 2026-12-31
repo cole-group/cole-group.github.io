@@ -1,0 +1,10 @@
+---
+layout: default
+---
+<article class="wrap page">
+<h1>{{ page.title }}</h1>
+<p class="meta">{{ page.date | date: "%-d %B %Y" }}{% if page.author %}, {{ page.author | escape }}{% endif %}</p>
+<div class="prose">
+{{ content }}
+</div>
+</article>

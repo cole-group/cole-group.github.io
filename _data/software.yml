@@ -1,0 +1,95 @@
+# Software. "group: ours" is shown with detail; "group: collaboration" as a short list.
+# featured: true puts it on the homepage.
+- name: presto
+  group: ours
+  featured: true
+  url: https://github.com/cole-group/presto
+  docs: https://cole-group.github.io/presto/latest/
+  short: Trains force field parameters to machine learning potential data
+  text: "Trains bespoke force fields in the Open Force Field format against a machine learning potential, in about 15 minutes per molecule."
+  developers: Finlay Clark
+- name: FEgrow
+  group: ours
+  featured: true
+  url: https://github.com/cole-group/FEgrow
+  docs: https://cole-group.github.io/FEgrow/
+  image: binding-pocket.jpg
+  alt: A molecule built into a protein binding pocket
+  short: Builds and scores series of molecules in a protein binding pocket
+  text: "Builds series of related molecules in protein binding pockets, for de novo design or as input to free energy calculations. It combines machine learning and molecular mechanics energies, scores with [gnina](https://github.com/gnina/gnina), and includes active learning for automated design."
+  developers: Mat Bieniek, Ben Cree
+- name: OpenFF-BespokeFit
+  group: ours
+  featured: true
+  url: https://github.com/openforcefield/openff-bespokefit
+  docs: https://docs.openforcefield.org/projects/bespokefit/en/stable/index.html
+  image: bespokefit.jpg
+  alt: A parent molecule and the fragment used to fit its central torsion
+  short: Fits molecule-specific torsion parameters in the Open Force Field format
+  text: "Fits molecule-specific torsion parameters to quantum mechanical, semi-empirical or machine learning reference data at scale. Developed with the [Open Force Field Initiative](https://openforcefield.org)."
+  developers: Josh Horton
+- name: nagl-mbis
+  group: ours
+  featured: true
+  url: https://github.com/cole-group/nagl-mbis
+  short: Assigns atomic charges with graph neural networks
+  text: "Trains graph neural networks to predict atomic charges, and assigns them to new molecules."
+  developers: Charlie Adams
+- name: smirnoff-plugins
+  group: ours
+  url: https://github.com/openforcefield/smirnoff-plugins
+  text: "Adds non-standard functional forms, such as the double exponential potential, to Open Force Field force fields."
+  developers: Josh Horton
+- name: QUBEKit
+  group: ours
+  url: https://github.com/qubekit/QUBEKit
+  image: qubekit.jpg
+  alt: QUBEKit logo
+  text: "Derives molecular mechanics force field parameters directly from quantum mechanics, including charges, Lennard-Jones terms, virtual sites, bonds, angles and torsions."
+  developers: Josh Horton, Chris Ringrose
+- name: RGMolSA
+  group: ours
+  url: https://github.com/RPirie96/RGMolSA
+  image: rgmolsa.jpg
+  alt: Molecular surfaces used to compare shape
+  text: "Compares the shapes of molecules using Riemannian geometry, for ligand-based virtual screening. A related package, [KQMolSA](https://github.com/RPirie96/KQMolSA), uses Kähler quantisation."
+  developers: Rachael Pirie
+- name: ModSeminario
+  group: ours
+  url: https://github.com/aa840/ModSeminario
+  image: modseminario.png
+  alt: "Two bonds meeting at an angle, labelled with the bond lengths and the directions used to calculate the angle force constant"
+  text: "Derives harmonic bond and angle force constants from the quantum mechanical Hessian matrix."
+  developers: Alice Allen (University of Cambridge)
+- name: MACE-OFF
+  group: collaboration
+  url: https://github.com/ACEsuit/mace-off
+  text: Transferable machine learning force field for organic molecules
+- name: a3fe
+  group: collaboration
+  url: https://github.com/michellab/a3fe
+  text: Automated adaptive absolute binding free energy calculations
+- name: emle-engine
+  group: collaboration
+  url: https://github.com/chemle/emle-engine
+  text: Electrostatic embedding for machine learning potentials in multiscale simulations
+- name: RED
+  group: collaboration
+  url: https://github.com/fjclark/red
+  text: Robust equilibration detection for molecular simulations
+- name: Open Force Field
+  group: collaboration
+  url: https://openforcefield.org
+  text: An open approach to better force fields
+- name: OpenMM
+  group: collaboration
+  url: https://openmm.org
+  text: High-performance toolkit for molecular simulation
+- name: Sire
+  group: collaboration
+  url: https://siremol.org/index.html
+  text: Molecular simulation framework
+- name: ONETEP
+  group: collaboration
+  url: http://www.onetep.org
+  text: Linear-scaling density functional theory

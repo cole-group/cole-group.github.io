@@ -1,0 +1,18 @@
+---
+layout: page
+title: Publications
+permalink: /publications/
+description: Publications and preprints from the Cole Group at Newcastle University.
+---
+<p class="lead">See also <a href="https://scholar.google.com/citations?user=VUw4uM8AAAAJ&amp;hl=en">Google Scholar</a> and <a href="https://orcid.org/0000-0003-2933-0719">ORCID</a>.</p>
+<h2>Preprints</h2>
+<ul class="pubs">
+{% for p in site.data.publications %}{% if p.type == 'preprint' %}{% include publication.html p=p %}{% endif %}{% endfor %}
+</ul>
+{% assign year = '' %}
+{% for p in site.data.publications %}{% if p.type == 'article' %}
+{% if p.year != year %}{% unless year == '' %}</ul>{% endunless %}{% assign year = p.year %}
+<h2>{{ year }}</h2>
+<ul class="pubs">
+{% endif %}{% include publication.html p=p %}{% endif %}{% endfor %}
+</ul>

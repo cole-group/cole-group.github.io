@@ -1,0 +1,12 @@
+# Open positions. Each one appears in the banner on every page and on Join us.
+# It disappears by itself after the closing date, but please delete it then too.
+# When there are no positions, leave just:  []
+- title: "Research Assistant/Associate in Computational Chemistry"
+  banner: "Open postdoc position: interatomic potentials for proteins."
+  closes: 2027-01-17
+  url: https://jobs.ncl.ac.uk/job/Newcastle-Research-Assistant-Associate-in-Computational-Chemistry/1468498433/
+  text: >-
+    A two-year position developing the next generation of protein force fields,
+    trained on experimental data and machine learning potentials. The project is
+    jointly funded by EPSRC and the DFG, with the Max Planck Institute for Polymer
+    Research and the Open Force Field Initiative.

@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{% if page.title %}{{ page.title }} | {{ site.title }}{% else %}{{ site.title }} | {{ site.tagline }}{% endif %}</title>
+<meta name="description" content="{{ page.description | default: site.description | escape }}">
+<link rel="canonical" href="{{ page.url | replace: 'index.html', '' | absolute_url }}">
+<link rel="icon" href="{{ '/assets/favicon.svg' | relative_url }}">
+<link rel="stylesheet" href="{{ '/assets/css/style.css' | relative_url }}">
+{% feed_meta %}
+</head>
+<body>
+<header><div class="wrap">
+  <a class="brand" href="{{ '/' | relative_url }}">{{ site.title }} @ Newcastle University</a>
+  <nav aria-label="Main">{% for n in site.data.navigation %}<a href="{{ n.url | relative_url }}"{% if page.url == n.url %} aria-current="page"{% endif %}>{{ n.title }}</a>{% endfor %}</nav>
+</div></header>
+{% for v in site.data.vacancies %}
+<div class="notice" data-closes="{{ v.closes | date: '%Y-%m-%d' }}"><div class="wrap">{{ v.banner }} Apply by {{ v.closes | date: '%-d %B %Y' }}. <a href="{{ v.url }}">See the advert</a></div></div>
+{% endfor %}
+<main>
+{{ content }}
+</main>
+<footer><div class="wrap">
+  <div><p><b>Contact</b></p><p><a href="mailto:daniel.cole@ncl.ac.uk">daniel.cole@ncl.ac.uk</a></p><p>Bedson Building, Newcastle University, Newcastle upon Tyne NE1 7RU</p></div>
+  <div><p><b>Find us</b></p>
+  <div class="social">
+    <a href="https://github.com/cole-group" aria-label="GitHub" title="GitHub">{% include icon-github.html %}</a>
+    <a href="https://www.linkedin.com/in/daniel-cole-3442b671/" aria-label="LinkedIn" title="LinkedIn">{% include icon-linkedin.html %}</a>
+    <a href="https://bsky.app/profile/colegroupncl.bsky.social" aria-label="Bluesky" title="Bluesky">{% include icon-bluesky.html %}</a>
+    <a href="https://orcid.org/0000-0003-2933-0719" aria-label="ORCID" title="ORCID">{% include icon-orcid.html %}</a>
+  </div></div>
+</div></footer>
+<script>
+// Hide vacancies once their closing date has passed
+(function () {
+  var d = new Date(), pad = function (n) { return (n < 10 ? '0' : '') + n; };
+  var today = d.getFullYear() + '-' + pad(d.getMonth() + 1) + '-' + pad(d.getDate());
+  document.querySelectorAll('[data-closes]').forEach(function (el) {
+    if (el.getAttribute('data-closes') < today) el.hidden = true;
+  });
+  var none = document.getElementById('no-vacancies');
+  if (none && !document.querySelector('.vacancy:not([hidden])')) none.hidden = false;
+})();
+// Play movies, unless the visitor has asked for reduced motion
+document.querySelectorAll('.movie').forEach(function (m) {
+  var v = m.querySelector('video'), b = m.querySelector('button');
+  var play = function () { var p = v.play(); if (p) p.catch(function () {}); };
+  v.addEventListener('play', function () { b.textContent = 'Pause'; });
+  v.addEventListener('pause', function () { b.textContent = 'Play'; });
+  b.addEventListener('click', function () { if (v.paused) play(); else v.pause(); });
+  if (!window.matchMedia('(prefers-reduced-motion: reduce)').matches) play();
+});
+</script>
+</body>
+</html>

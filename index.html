@@ -1,0 +1,49 @@
+---
+layout: default
+---
+<div class="hero">
+  <div>
+    <h1>Better molecular models for drug design</h1>
+    <p>We use quantum mechanics and machine learning to model how molecules move and interact, and build open software that puts those models to work in drug discovery.</p>
+    <p class="links"><a href="/research/">Our research</a><a href="https://github.com/cole-group">GitHub</a></p>
+  </div>
+  {% include movie.html file="tyk2" alt="Molecular dynamics simulation of a small molecule, drawn as orange sticks, moving in the binding pocket of the protein TYK2" %}
+</div>
+
+<section id="research"><div class="wrap">
+  <div class="head"><h2>Research</h2><a href="/research/">More about our research</a></div>
+  <div class="three">
+    <div><img class="logo" src="/assets/img/openforcefield.jpg" alt="Open Force Field logo">
+      <h3><a href="/research/#open-force-fields">Open force fields</a></h3><p>With the Open Force Field Initiative, we develop the Sage force fields and tools that tailor them to individual molecules.</p></div>
+    <div><img src="/assets/img/mace.jpg" alt="Three-dimensional model of a small organic molecule">
+      <h3><a href="/research/#machine-learning">Machine learning potentials</a></h3><p>We co-develop MACE-OFF, a transferable machine learning force field for organic molecules, and neural network charge models.</p></div>
+    <div><img class="fill" src="/assets/img/binding-pocket.jpg" alt="Molecule built into a protein binding pocket with FEgrow">
+      <h3><a href="/research/#drug-design">Computer-aided drug design</a></h3><p>We build and score molecules in protein binding pockets, calculate binding free energies, and test our methods in blind challenges.</p></div>
+  </div>
+</div></section>
+
+<section class="tint"><div class="wrap">
+  <div class="head"><h2>News</h2><a href="/news/">All news</a></div>
+  {% include news.html limit=3 %}
+</div></section>
+
+<section><div class="wrap">
+  <div class="head"><h2>Software</h2><a href="/software/">All software</a></div>
+  <ul class="rows">
+  {% for s in site.data.software %}{% if s.featured %}<li><b><a href="{{ s.url }}">{{ s.name }}</a></b><div>{{ s.short }}</div></li>
+  {% endif %}{% endfor %}</ul>
+</div></section>
+
+<section class="tint"><div class="wrap">
+  <div class="head"><h2>Selected publications</h2><a href="/publications/">Full list</a></div>
+  <ul class="pubs">
+  {% for p in site.data.publications %}{% if p.featured %}{% include publication.html p=p %}{% endif %}{% endfor %}
+  </ul>
+</div></section>
+
+<section><div class="wrap">
+  <div class="head"><h2>People</h2><a href="/people/">Full profiles and alumni</a></div>
+  <div class="people">
+  {% for m in site.data.people %}<div><img src="/assets/img/people/{{ m.photo }}" alt=""><b>{{ m.name }}</b><span>{{ m.role }}</span></div>
+  {% endfor %}</div>
+</div></section>

@@ -1,0 +1,12 @@
+---
+layout: page
+title: News
+permalink: /news/
+description: News and longer posts from the Cole Group.
+---
+{% include news.html %}
+<p style="margin-top:24px">For more frequent updates, follow us on <a href="https://bsky.app/profile/colegroupncl.bsky.social">Bluesky</a>.</p>
+<h2>Longer posts</h2>
+<ul class="rows">
+{% for p in site.posts %}<li><span>{{ p.date | date: "%B %Y" }}</span><div><a href="{{ p.url }}">{{ p.title }}</a></div></li>
+{% endfor %}</ul>

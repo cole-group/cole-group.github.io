@@ -1,0 +1,34 @@
+# News, newest first. The first three appear on the homepage.
+# Links are written [text](address).
+- date: December 2026
+  text: "We are recruiting a [postdoctoral researcher](https://jobs.ncl.ac.uk/job/Newcastle-Research-Assistant-Associate-in-Computational-Chemistry/1468498433/) in protein force field design, funded by EPSRC and the DFG. The closing date is 17 January 2027."
+- date: October 2026
+  text: "Asma, Finlay and Josh’s [pose prediction paper](https://doi.org/10.1021/acs.jcim.6c02582) is out in JCIM, describing our entry to the ASAP-Polaris-OpenADMET antiviral challenge."
+- date: June 2026
+  text: "New preprint with SandboxAQ on [presto](https://github.com/cole-group/presto), which trains a bespoke force field in about 15 minutes per molecule."
+- date: January 2026
+  text: "Our collaboration with Harry Moore and Gábor Csányi on computing solvation free energies with MACE-OFF is [published in JACS](https://doi.org/10.1021/jacs.5c10940)."
+- date: November 2025
+  text: "Our graph neural network charge model, developed with Kuano and the Open Force Field Initiative, is [published in JCTC](https://doi.org/10.1021/acs.jctc.5c01520)."
+- date: October 2025
+  text: "We taught force field assignment and protein-ligand simulation at the CCPBioSim training week. The [tutorial](https://github.com/openforcefield/ccpbiosim-2025) is online."
+- date: July 2025
+  text: "Newcastle hosted the 2025 CCP5 Summer School. Thank you to all the students, lecturers and guest speakers."
+- date: May 2025
+  text: "MACE-OFF, a transferable machine learning force field for organic molecules, is [published in JACS](https://doi.org/10.1021/jacs.4c07099)."
+- date: January 2025
+  text: "Ben and Mat’s work on [active learning for compound prioritisation](https://doi.org/10.1039/D4DD00343H) is out in Digital Discovery, in collaboration with Siddique Amin and Akane Kawamura."
+- date: January 2025
+  text: "Finlay’s [paper](http://www.dx.doi.org/10.1021/acs.jctc.4c01359) and open software for automating the post-processing of molecular simulations are out in JCTC."
+- date: December 2024
+  text: "Congratulations to Ben Cree on passing his PhD viva."
+- date: December 2024
+  text: "We wrote about our experience of the CACHE hit-finding challenge [on our blog](/2024/09/10/cache.html)."
+- date: November 2024
+  text: "Finlay and Asma presented their drug design projects at the MGMS Young Modellers’ Forum."
+- date: April 2020
+  text: "Daniel has been awarded a UKRI Future Leaders Fellowship to design force fields for biomolecular modelling and drug discovery."
+- date: June 2019
+  text: "Congratulations to Lauren Nelson, who won best presentation at the School of Natural and Environmental Sciences postgraduate conference."
+- date: February 2019
+  text: "Our [paper with the Jorgensen lab](http://dx.doi.org/10.1039/C9MD00017H) was accepted in MedChemComm for its New Talent in Medicinal Chemistry collection."

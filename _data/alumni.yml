@@ -1,0 +1,65 @@
+# Former members, most recent first. Leave a field blank if it is not known:
+# the symbol or link is then simply not shown.
+
+- name: João Morado
+  role: "Research Associate, 2026"
+  next: "Acellera"
+  next_url: https://www.acellera.com
+  github: https://github.com/JMorado
+  linkedin: https://www.linkedin.com/in/jo%C3%A3o-morado-55a420226/
+
+- name: Charlie Adams
+  role: "Postdoctoral Research Associate, 2023–2025"
+  next: "Lhasa"
+  next_url: https://www.lhasalimited.org
+  github: https://github.com/bismuthadams1
+  linkedin: https://www.linkedin.com/in/charlie-adams-093777124/
+
+- name: Josh Horton
+  role: "PhD student, 2016–2019; Postdoctoral Research Associate, 2020–2024"
+  next: "Open Molecular Software Foundation"
+  next_url: https://omsf.io
+  github: https://github.com/jthorton
+  linkedin: https://www.linkedin.com/in/josh-horton-685a02105/
+
+- name: Mateusz (Mat) Bieniek
+  role: "Research Software Engineer, 2021–2024"
+  next: "Exscientia"
+  next_url: https://www.recursion.com
+  github: https://github.com/bieniekmateusz
+  linkedin: https://www.linkedin.com/in/bieniekmat/
+
+- name: Ben Cree
+  role: "PhD student, 2020–2024"
+  next: "RIKEN Center for Computational Science"
+  next_url: https://www.riken.jp/en/research/labs/r-ccs/index.html
+  github: https://github.com/BenCree
+  linkedin: https://www.linkedin.com/in/ben-cree-16b6141a1/
+
+- name: Rachael Pirie
+  role: "PhD student, 2019–2023"
+  next: "NextMove Software"
+  next_url: https://www.nextmovesoftware.com/index.html
+  github: https://github.com/RPirie96
+  linkedin: https://www.linkedin.com/in/rmepirie/
+
+- name: Chris Ringrose
+  role: "PhD student, 2018–2022"
+  next: "Cambridge Crystallographic Data Centre"
+  next_url: https://www.ccdc.cam.ac.uk
+  github: https://github.com/CRingrose94
+  linkedin: https://www.linkedin.com/in/chris-ringrose-1b9951198/
+
+- name: Lauren Nelson
+  role: "PhD student, 2017–2021"
+  next: "Cresset"
+  next_url: https://cresset-group.com
+  github: https://github.com/lefnelso
+  linkedin: https://www.linkedin.com/in/lauren-phillips-916b0aa2/
+
+- name: Vadiraj Kurdekar
+  role: "Postdoctoral Research Associate, 2018–2019"
+  next: "Exscientia"
+  next_url: https://www.recursion.com
+  github:
+  linkedin: https://www.linkedin.com/in/vadiraj-kurdekar-03011968/
