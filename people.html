@@ -1,0 +1,30 @@
+---
+layout: page
+title: People
+permalink: /people/
+description: Current members and alumni of the Cole Group.
+---
+{% for m in site.data.people %}<div class="member">
+<img src="/assets/img/people/{{ m.photo }}" alt="{{ m.name }}">
+<div><h3>{{ m.name }}</h3><p class="role">{{ m.role }}{% if m.since %}, since {{ m.since }}{% endif %}</p>{{ m.bio | markdownify }}{% if m.cv %}<p class="cv"><a href="{{ m.cv }}">Curriculum vitae (PDF, 2 pages)</a></p>{% endif %}
+{% if m.roles %}<h4>Academic roles</h4><ul>{% for x in m.roles %}<li>{{ x | markdownify | remove: "<p>" | remove: "</p>" | strip }}</li>{% endfor %}</ul>{% endif %}
+{% if m.qualifications %}<h4>Qualifications</h4><ul>{% for x in m.qualifications %}<li>{{ x | markdownify | remove: "<p>" | remove: "</p>" | strip }}</li>{% endfor %}</ul>{% endif %}</div>
+</div>
+{% endfor %}
+<h2>Alumni</h2>
+<p>Former members, with where they went next.</p>
+<ul class="alumni">
+{% for a in site.data.alumni %}<li>
+<div><b>{{ a.name }}</b><span>{{ a.role }}</span></div>
+<div>{% if a.next_url %}<a href="{{ a.next_url }}">{{ a.next }}</a>{% else %}{{ a.next }}{% endif %}</div>
+<div class="icons">{% if a.github %}<a class="gh" href="{{ a.github }}" aria-label="{{ a.name }} on GitHub" title="GitHub">{% include icon-github.html %}</a>{% endif %}{% if a.linkedin %}<a class="li" href="{{ a.linkedin }}" aria-label="{{ a.name }} on LinkedIn" title="LinkedIn">{% include icon-linkedin.html %}</a>{% endif %}</div>
+</li>
+{% endfor %}</ul>
+<h2>Co-supervised PhD students</h2>
+<ul>
+<li>Finlay Clark, with Julien Michel, University of Edinburgh (2021–2025)</li>
+<li>Dávid Kovács, with Gábor Csányi, University of Cambridge (2020–2024)</li>
+<li>Josh Littlefair, with Tom Penfold, Newcastle University (2016–2021)</li>
+<li>Edward Linscott, with Mike Payne, University of Cambridge (2015–2019)</li>
+<li>Alice Allen, with Mike Payne, University of Cambridge (2015–2018)</li>
+</ul>

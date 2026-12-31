@@ -1,0 +1,4 @@
+<div class="movie">
+<video src="{{ '/assets/movies/' | append: include.file | append: '.mp4' | relative_url }}" poster="{{ '/assets/movies/' | append: include.file | append: '.jpg' | relative_url }}" aria-label="{{ include.alt | escape }}" muted loop playsinline preload="metadata"></video>
+<button type="button">Play</button>
+</div>

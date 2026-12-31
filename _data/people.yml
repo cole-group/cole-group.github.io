@@ -1,0 +1,58 @@
+# Current members, in the order shown. Photos are square, in assets/img/people/.
+# "roles" and "qualifications" are optional lists, shown under the biography.
+# "cv" is optional: the address of a PDF, shown as a link under the biography.
+# When someone leaves, delete their entry here and add a line to alumni.yml.
+- name: Daniel Cole
+  role: Reader and UKRI Future Leaders Fellow
+  photo: cole.jpg
+  cv: /assets/CV-cole-2page.pdf
+  bio: >-
+    Before joining Newcastle in 2016, Daniel held a Marie Curie International Outgoing
+    Fellowship, hosted by [Prof. William Jorgensen](http://zarbi.chem.yale.edu/) at Yale University and
+    [Prof. Mike Payne](http://www.tcm.phy.cam.ac.uk/profiles/mcp1/) at the University of Cambridge. Earlier posts were as a
+    research associate in Cambridge and at the National University of Singapore.
+  roles:
+    - "Governing Board Member at the [Open Force Field Consortium](https://openforcefield.org)"
+    - "Technical Advisory Council Member at [Open Free Energy](https://openfree.energy)"
+    - "Member of the [CCPBioSim](https://www.ccpbiosim.ac.uk) Management Group"
+    - "Editorial Board of the [Living Journal of Computational Molecular Science](https://livecomsjournal.org/index.php/livecoms/)"
+  qualifications:
+    - "Ph.D. in Physics, [Theory of Condensed Matter group](http://www.tcm.phy.cam.ac.uk/), University of Cambridge, 2008"
+    - "M.Sci. and B.A. in Natural Sciences, University of Cambridge, 2004"
+- name: Finlay Clark
+  role: Research Associate
+  since: 2025
+  photo: clark.jpg
+  bio: >-
+    Finlay is improving the accuracy of transferable and molecule-specific force fields
+    with the [Open Force Field Initiative](https://openforcefield.org). He completed his M.Chem. and PhD
+    at the University of Edinburgh, where he worked with
+    [Prof. Julien Michel](https://www.julienmichel.net/lab/) and AstraZeneca on automating
+    [absolute binding free energy calculations](https://github.com/michellab/a3fe).
+- name: Hayoung Choi
+  role: PhD student
+  since: 2026
+  photo: choi.jpg
+  bio: >-
+    Hayoung is investigating machine learning potentials as a source of training data for
+    classical non-bonded interactions, in collaboration with [SandboxAQ](https://www.sandboxaq.com).
+    She studied Natural Sciences and Biochemistry at the University of Cambridge.
+    Co-supervised by [Ioan-Bogdan Magdău](https://www.ncl.ac.uk/nes/people/profile/ioanmagdau.html).
+- name: Asma Feriel Khoualdi
+  role: PhD student, MoSMed CDT
+  since: 2023
+  photo: khoualdi.jpg
+  bio: >-
+    Asma Feriel uses machine learning and structure-based drug design to understand protein
+    dynamics and flexible binding pockets. She has a B.Sc. in Physiology from McGill
+    University and an M.Sc. in Bioinformatics from the Université de Montréal. Co-supervised by
+    [Matteo Degiacomi](https://degiacomi.org/people/) and [Wyatt Yue](https://wyattyue.github.io).
+- name: Chi Kit Ng
+  role: PhD student
+  since: 2024
+  photo: ng.jpg
+  bio: >-
+    Chi Kit applies machine learning and structure-based drug design to binding pose
+    prediction and inhibitor design. He has an M.Sc. in Computer Science from Newcastle
+    University. Co-supervised by [Jichun Li](https://www.ncl.ac.uk/computing/staff/profile/jichunli.html)
+    and [Paul Race](https://www.ncl.ac.uk/nes/people/profile/paulrace1.html).

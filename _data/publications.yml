@@ -1,0 +1,541 @@
+# Publications, newest first. This one list feeds the Publications page, the
+# key papers on the Research page and the selection on the homepage.
+#
+# Each entry is shown as:  authors  title (linked to url)  details
+# "details" is everything after the title, including the full stop before the
+# journal name. Use <em> for the journal and <strong> for the volume.
+#
+# type:     preprint or article
+# theme:    optional, puts the paper on the Research page
+#           (open-force-fields, machine-learning, drug-design, earlier-work)
+# featured: optional, true puts the paper on the homepage
+
+- authors: "Morado J, Zinovjev K, Hedges LO, Michel J, Cole DJ,"
+  title: "Atomic Environment Aware Lennard-Jones Parameterization for Electrostatic Embedding ML/MM Simulations"
+  url: "https://doi.org/10.26434/chemrxiv.15004404/v1"
+  details: ". Chemrxiv, 2026."
+  year: 2026
+  type: preprint
+
+- authors: "Clark F, Pope T, Maier S, Boothroyd S, Horton JT, Ryczko K, Bortolato A, Cole DJ,"
+  title: "Fast training of bespoke Open Force Field valence parameters using machine learning interatomic potentials"
+  url: "https://doi.org/10.1039/D6DD00446F"
+  details: ". <em>Digital Discovery</em>, 2026, in press."
+  year: 2026
+  type: article
+  theme: open-force-fields
+
+- authors: "Khoualdi AF, Clark F, Horton JT, Cole DJ,"
+  title: "Evaluation of Physics-Based Pose Prediction and the Role of Receptor Flexibility in a Community Antiviral Blind Challenge"
+  url: "https://doi.org/10.1021/acs.jcim.6c02582"
+  details: ". <em>Journal of Chemical Information and Modelling</em>, 2026, <strong>66</strong>, 13597-13608."
+  year: 2026
+  type: article
+  theme: drug-design
+
+- authors: "Wang L, Alibay I, Behara PK, Boothroyd S, Cavender CE, Horton JT, McIsaac AR, Mitchell A, Morales B, Thompson MW, Wagner JR, Westbrook BR, Bayly CI, Chodera JD, Cole DJ, Eastwood JRB, Shirts MR, Mobley DL,"
+  title: "Developing and benchmarking Sage 2.3.0 with the AshGC neural network charge model"
+  url: "http://doi.org/10.1021/acs.jctc.6c00169"
+  details: ". <em>Journal of Chemical Theory and Computation</em>, 2026, <strong>22</strong>(9), 4507-4531."
+  year: 2026
+  type: article
+  theme: open-force-fields
+  featured: true
+
+- authors: "MacDermott-Opeskin H, Scheen J, Wognum C et al.,"
+  title: "A Computational Community Blind Challenge on Pan-Coronavirus Drug Discovery Data"
+  url: "https://doi.org/10.1021/acs.jcim.5c02106"
+  details: ". <em>Journal of Chemical Information and Modelling</em>, 2026, <strong>66</strong>(6), 3129-3149."
+  year: 2026
+  type: article
+
+- authors: "Moore JH, Cole DJ, Csányi G,"
+  title: "Computing Solvation Free Energies of Small Molecules with Experimental Accuracy"
+  url: "https://doi.org/10.1021/jacs.5c10940"
+  details: ". <em>Journal of the American Chemical Society</em>, 2026, <strong>148</strong>(5), 4928-4937."
+  year: 2026
+  type: article
+  theme: machine-learning
+  featured: true
+
+- authors: "Adams C, Horton JT, Wang L, Boothroyd S, Mobley DL, Wright DW, Cole DJ,"
+  title: "A Graph Neural Network Charge Model Targeting Accurate Electrostatic Properties of Organic Molecules"
+  url: "https://doi.org/10.1021/acs.jctc.5c01520"
+  details: ". <em>Journal of Chemical Theory and Computation</em>, 2025, <strong>21</strong>(23), 12133-12148."
+  year: 2025
+  type: article
+  theme: machine-learning
+
+- authors: "Morado J, Zinovjev K, Hedges LO, Cole DJ, Michel J,"
+  title: "Enhancing Electrostatic Embedding for ML/MM Free Energy Calculation"
+  url: "https://doi.org/10.1021/acs.jctc.5c01464"
+  details: ". <em>Journal of Chemical Theory and Computation</em>, 2025, <strong>21</strong>(22), 11805-11819."
+  year: 2025
+  type: article
+  theme: machine-learning
+
+- authors: "Pirie R, Hall SJ, Cole DJ, Murphy T,"
+  title: "Riemannian Geometry and Molecular Similarity II: Kähler Quantization"
+  url: "https://doi.org/10.1098/rspa.2024.0707"
+  details: ". <em>Proceedings of the Royal Society A</em>, 2025, <strong>481</strong>, 20240707."
+  year: 2025
+  type: article
+
+- authors: "Herasymenko O, Silva M, Abu-Saleh AA, et al.,"
+  title: "CACHE Challenge #2: Targeting the RNA Site of the SARS-CoV-2 Helicase Nsp13"
+  url: "https://doi.org/10.1021/acs.jcim.5c00535"
+  details: ". <em>Journal of Chemical Information and Modelling</em>, 2025, <strong>65</strong>(13), 6884-6898."
+  year: 2025
+  type: article
+
+- authors: "Kovács DP, Moore JH, Browning NJ, Batatia I, Horton JT, Pu Y, Kapil V, Witt WC, Magdau I-B, Cole DJ, Csányi G,"
+  title: "MACE-OFF: Short-range Transferable Machine Learning Force Fields for Organic Molecules"
+  url: "https://doi.org/10.1021/jacs.4c07099"
+  details: ". <em>Journal of the American Chemical Society</em>, 2025, <strong>147</strong>(21), 17598-17611."
+  year: 2025
+  type: article
+  theme: machine-learning
+  featured: true
+
+- authors: "Wang Y, Takaba K, Chen MS, Wieder M, Xu Y, Zhang JZH, Yu K, Wang X, Zhang L, Cole DJ, Rackers JA, Greener JG, Eastman P, Martiniani S, Tuckerman ME,"
+  title: "On the design space between molecular mechanics and machine learning force fields"
+  url: "https://doi.org/10.1063/5.0237876"
+  details: ". <em>Applied Physics Reviews</em> 2025, <strong>12</strong>(2), 021304."
+  year: 2025
+  type: article
+
+- authors: "Cree B, Bieniek MK, Amin S, Kawamura A, Cole DJ,"
+  title: "Active learning driven prioritisation of compounds from on-demand libraries targeting the SARS-CoV-2 main protease."
+  url: "https://doi.org/10.1039/D4DD00343H"
+  details: " <em>Digital Discovery</em>, 2025, <strong>4</strong>, 438-450."
+  year: 2025
+  type: article
+  theme: drug-design
+
+- authors: "Clark F, Cole DJ, Michel J,"
+  title: "Robust Automated Truncation Point Selection for Molecular Simulations"
+  url: "http://www.dx.doi.org/10.1021/acs.jctc.4c01359"
+  details: ". <em>Journal of Chemical Theory and Computation</em>, 2025, <strong>21</strong>, 88-101."
+  year: 2025
+  type: article
+
+- authors: "Clark F, Robb G, Cole DJ, Michel J,"
+  title: "Automated Adaptive Absolute Binding Free Energy Calculations"
+  url: "http://www.dx.doi.org/10.1021/acs.jctc.4c00806"
+  details: ". <em>Journal of Chemical Theory and Computation</em>, 2024, <strong>20</strong>, 7806-7828."
+  year: 2024
+  type: article
+  theme: drug-design
+
+- authors: "Pirie R, Stanway-Gordon HA, Stewart HL, Wilson KL, Paton S, Tyerman J, Cole DJ, Fowler K, Waring MJ."
+  title: "An analysis of the physicochemical properties of oral drugs from 2000 to 2022"
+  url: "https://doi.org/10.1039/D4MD00160E"
+  details: ". <em>RSC Medicinal Chemistry</em>, 2024, <strong>15</strong>, 3125-3132."
+  year: 2024
+  type: article
+
+- authors: "Behara PK, Jang H, Horton JT, Gokey T, Dotson DL, Boothroyd S, Bayly CI, Cole DJ, Wang L-P, Mobley DL,"
+  title: "Benchmarking Quantum Mechanical Levels of Theory for Valence Parametrization in Force Fields"
+  url: "http://www.dx.doi.org/10.1021/acs.jpcb.4c03167"
+  details: ". <em>Journal of Physical Chemistry B</em>, 2024, <strong>128</strong>, 7888-7902."
+  year: 2024
+  type: article
+
+- authors: "Wang L, Behara PK, Thompson MW, Gokey T, Wang Y, Wagner JR, Cole DJ, Gilson MK, Shirts MR, Mobley DL."
+  title: "The Open Force Field Initiative: Open Software and Open Science for Molecular Modeling"
+  url: "https://doi.org/10.1021/acs.jpcb.4c01558"
+  details: ". <em>Journal of Physical Chemistry B,</em> 2024, <strong>128</strong>, 7043-7067."
+  year: 2024
+  type: article
+
+- authors: "Hall SJ, Pirie R, Cole DJ,"
+  title: "Riemannian Geometry and Molecular Similarity I: Spectrum of the Laplacian"
+  url: "https://doi.org/10.1098/rspa.2023.0343"
+  details: ". <em>Proceedings of the Royal Society A</em>, 2024, <strong>480</strong>, 20230343."
+  year: 2024
+  type: article
+
+- authors: "Horton JT, Boothroyd S, Behara PK, Mobley DL, Cole DJ,"
+  title: "A transferable double exponential potential for condensed phase simulations of small molecules"
+  url: "https://doi.org/10.1039/D3DD00070B"
+  details: ". <em>Digital Discovery</em>, 2023, <strong>2</strong>, 1178-1187."
+  year: 2023
+  type: article
+
+- authors: "Clark F, Robb G, Cole DJ, Michel J,"
+  title: "Comparison of Receptor-Ligand Restraint Schemes for Alchemical Absolute Binding Free Energy Calculations"
+  url: "https://doi.org/10.1021/acs.jctc.3c00139"
+  details: ". <em>Journal of Chemical Theory and Computation</em>, 2023, <strong>19</strong>, 3686-3704."
+  year: 2023
+  type: article
+
+- authors: "Boothroyd S, Behara PK, Madin OC, Hahn DF, Jang H, Gapsys V, Wagner JR, Horton JT, Dotson DL, Thompson MW, Maat J, Gokey T, Wang L-P, Cole DJ, Gilson MK, Chodera JD, Bayly CI, Shirts MR, Mobley DL,"
+  title: "Development and Benchmarking of Open Force Field 2.0.0 — the Sage Small Molecule Force Field"
+  url: "https://doi.org/10.1021/acs.jctc.3c00039"
+  details: ". <em>Journal of Chemical Theory and Computation</em>, 2023, <strong>19</strong>, 3251-3275."
+  year: 2023
+  type: article
+  theme: open-force-fields
+
+- authors: "Jorge M, Barrera MC, Milne AW, Ringrose C, Cole DJ,"
+  title: "What is the Optimal Dipole Moment for Nonpolarizable Models of Liquids?"
+  url: "https://doi.org/10.1021/acs.jctc.2c01123"
+  details: " <em>Journal of Chemical Theory and Computation</em>, 2023, <strong>19</strong>, 1790-1804."
+  year: 2023
+  type: article
+
+- authors: "Horton JT, Boothroyd S, Wagner J, Mitchell JA, Gokey T, Dotson DL, Behara PK, Ramaswamy VK, Mackey M, Chodera JD, Anwar J, Mobley DL, Cole DJ,"
+  title: "Open Force Field BespokeFit: Automating Bespoke Torsion Parametrization At Scale"
+  url: "https://doi.org/10.1021/acs.jcim.2c01153"
+  details: ". <em>Journal of Chemical Information and Modeling</em>, 2022, <strong>62</strong>, 5622-5633."
+  year: 2022
+  type: article
+  theme: open-force-fields
+
+- authors: "Bieniek MK, Cree B, Pirie R, Horton JT, Tatum NJ, Cole DJ,"
+  title: "An Open-Source Molecular Builder and Free Energy Preparation Workflow"
+  url: "https://doi.org/10.1038/s42004-022-00754-9"
+  details: ". <em>Communications Chemistry</em>, 2022, <strong>5</strong>, 136."
+  year: 2022
+  type: article
+  theme: drug-design
+
+- authors: "Ringrose C, Horton JT, Wang L-P, Cole DJ."
+  title: "Exploration and Validation of Force Field Design Protocols through QM-to-MM Mapping"
+  url: "https://doi.org/10.1039/D2CP02864F"
+  details: ". <em>Physical Chemistry Chemical Physics</em>, 2022, <strong>24</strong>, 17014-17027."
+  year: 2022
+  type: article
+
+- authors: "Kovács DP, van der Oord C, Kucera J, Allen AEA, Cole DJ, Ortner C, Csányi G."
+  title: "Linear Atomic Cluster Expansion Force Fields for Organic Molecules: beyond RMSE"
+  url: "https://doi.org/10.1021/acs.jctc.1c00647"
+  details: ", <em>Journal of Chemical Theory and Computation</em>, 2021, <strong>17</strong>, 7696-7711."
+  year: 2021
+  type: article
+
+- authors: "Littlefair JD, Cole DJ, Penfold TJ."
+  title: "On Assessing Functional Errors in Density Functional Theory using Atomisation Energies and Electric Field Gradients"
+  url: "https://doi.org/10.1002/qua.26799"
+  details: ", <em>International Journal of Quantum Chemistry</em>, 2021, e26799."
+  year: 2021
+  type: article
+
+- authors: "Yang L, Horton JT, Payne MC, Penfold TJ, Cole DJ."
+  title: "Modelling Molecular Emitters in Organic Light Emitting Diodes with the Quantum Mechanical Bespoke Force Field"
+  url: "https://doi.org/10.1021/acs.jctc.1c00135"
+  details: ", <em>Journal of Chemical Theory and Computation</em>, 2021, <strong>17</strong>, 5021-5033."
+  year: 2021
+  type: article
+
+- authors: "Nelson L, Bariami S, Ringrose C, Horton JT, Kurdekar V, Mey ASJS, Michel J, Cole DJ."
+  title: "Implementation of the QUBE force field in SOMD for high-throughput alchemical free energy calculations"
+  url: "https://doi.org/10.1021/acs.jcim.1c00328"
+  details: ", <em>Journal of Chemical Information and Modeling</em>, 2021, <strong>61</strong>, 2124-2130."
+  year: 2021
+  type: article
+
+- authors: "Chaillet ML, Lengauer F, Adolphs J, Müh F, Fokas AS, Cole DJ, Chin AW, Renger T."
+  title: "Static Disorder in Excitation Energies of the Fenna-Matthews-Olson Protein: Structure-Based Theory Meets Experiment"
+  url: "https://doi.org/10.1021/acs.jpclett.0c03123"
+  details: ". <em>Journal of Physical Chemistry Letters</em> 2020, <strong>11</strong>, 10306-10314."
+  year: 2020
+  type: article
+
+- authors: "Linscott EB, Cole DJ, Hine NDM, Payne MC, Weber C."
+  title: "ONETEP+TOSCAM: Uniting dynamical mean field theory and linear-scaling density functional theory"
+  url: "https://doi.org/10.1021/acs.jctc.0c00162"
+  details: ". <em>Journal of Chemical Theory and Computation</em> 2020, <strong>16</strong>, 4899-4911."
+  year: 2020
+  type: article
+
+- authors: "Cole DJ, Mones L, Csányi G."
+  title: "A Machine Learning Based Intramolecular Force Field for a Flexible Organic Molecule"
+  url: "https://doi.org/10.1039/D0FD00028K"
+  details: ". <em>Faraday Discussions</em> 2020, <strong>224</strong>, 247-264."
+  year: 2020
+  type: article
+
+- authors: "Prentice JCA, Aarons J, Womack JC, Allen AEA, Andrinopoulos L, Anton L, Bell RA, Bhandari A, Bramley GA, Charlton RJ, Clements RJ, Cole DJ, Constantinescu G, Corsetti F, Dubois SMM, Duff KKB, Escartín JM, Greco A, Hill Q, Lee LP, Linscott E, O’Regan DD, Phipps MJS, Ratcliff LE, Serrano AR, Tait EW, Teobaldi G, Vitale V, Yeung N, Zuehlsdorff TJ, Dziedzic J, Haynes PD, Hine NDM, Mostofi AA, Payne MC, Skylaris CK."
+  title: "The ONETEP linear-scaling density functional theory program"
+  url: "https://doi.org/10.1063/5.0004445"
+  details: ". <em>Journal of Chemical Physics</em> 2020, <strong>152</strong>, 174111."
+  year: 2020
+  type: article
+
+- authors: "Gougoula E, Cole DJ, Walker NR."
+  title: "Bifunctional Hydrogen Bonding of Imidazole with Water Explored by Rotational Spectroscopy and DFT Calculations"
+  url: "https://doi.org/10.1021/acs.jpca.0c00544"
+  details: ". <em>Journal of Physical Chemistry A</em> 2020, <strong>124</strong>, 2649-2659."
+  year: 2020
+  type: article
+
+- authors: "Horton JT, Allen AEA, Cole DJ."
+  title: "Modelling Flexible Protein-Ligand Binding in p38α MAP Kinase using the QUBE Force Field"
+  url: "http://www.dx.doi.org/10.1039/C9CC08574B"
+  details: ". <em>Chemical Communications</em> 2020, <strong>56</strong>, 932-935."
+  year: 2020
+  type: article
+
+- authors: "al-Badri MA, Linscott EB, Georges A, Cole DJ, Weber C."
+  title: "Super-exchange mechanism and quantum many body excitations in the archetypal hemocyanin/tyrosinase di-Cu oxo-bridge"
+  url: "https://doi.org/10.1038/s42005-019-0270-1"
+  details: ". <em>Communications Physics</em> 2020, <strong>3</strong>, 4."
+  year: 2020
+  type: article
+
+- authors: "Qian Y, Cabeza de Vaca I, Vilseck JZ, Cole DJ, Tirado-Rives J, Jorgensen WL."
+  title: "Absolute Free Energy of Binding Calculations for Macrophage Migration Inhibitory Factor in Complex with a Drug-like Inhibitor"
+  url: "https://pubs.acs.org/doi/10.1021/acs.jpcb.9b07588"
+  details: ". <em>Journal of Physical Chemistry B</em> 2019, <strong>123</strong>, 8675-8685."
+  year: 2019
+  type: article
+
+- authors: "Allen AEA, Robertson MJ, Payne MC, Cole DJ."
+  title: "Development and Validation of the Quantum Mechanical Bespoke Protein Force Field"
+  url: "https://doi.org/10.1021/acsomega.9b01769"
+  details: ". <em>ACS Omega</em> 2019, <strong>4</strong>, 14537-14550."
+  year: 2019
+  type: article
+
+- authors: "Cole DJ, Horton JT, Nelson L, Kurdekar V."
+  title: "The Future of Force Fields in Computer Aided Drug Design"
+  url: "https://doi.org/10.4155/fmc-2019-0196"
+  details: ". <em>Future Medicinal Chemistry</em> 2019, <strong>11</strong>, 2359-2363."
+  year: 2019
+  type: article
+
+- authors: "Manz T, Chen T, Cole DJ, Gabaldon Limas N, Fiszbein B."
+  title: "New Scaling Relations to Compute Atom-in-Material Polarizabilities and Dispersion Coefficients: Part 1. Theory and Accuracy"
+  url: "https://pubs.rsc.org/en/content/articlelanding/2019/RA/C9RA03003D#!divAbstract"
+  details: ". <em>RSC Advances</em> 2019, <strong>9</strong>, 19297-19324."
+  year: 2019
+  type: article
+
+- authors: "Cole DJ, Cabeza de Vaca I, Jorgensen WL."
+  title: "Computation of Protein-Ligand Binding Free Energies using Quantum Mechanical Bespoke Force Fields"
+  url: "http://dx.doi.org/10.1039/C9MD00017H"
+  details: ". <em>MedChemComm</em> 2019, <strong>10</strong>, 1116-1120. <a href=\"https://pubs.rsc.org/en/journals/articlecollectionlanding?sercode=md&amp;themeid=28e1b72a-e1ff-4f1c-855a-5ab1f14aaa23\">New Talent in Medicinal Chemistry</a> Themed Collection."
+  year: 2019
+  type: article
+
+- authors: "Horton JT, Allen AEA, Dodda L, Cole DJ."
+  title: "QUBEKit: Automating the Derivation of Force Field Parameters from Quantum Mechanics"
+  url: "https://doi.org/10.1021/acs.jcim.8b00767"
+  details: ". <em>Journal of Chemical Information and Modeling</em> 2019, <strong>59</strong>(4), 1366-1381."
+  year: 2019
+  type: article
+  theme: earlier-work
+
+- authors: "Linscott EB, Cole DJ, Payne MC, O’Regan DD."
+  title: "Role of spin in the calculation of Hubbard U and Hund’s J parameters from first principles"
+  url: "https://journals.aps.org/prb/abstract/10.1103/PhysRevB.98.235157"
+  details: ". <em>Physical Review B</em> 2018, <strong>98</strong>, 235157."
+  year: 2018
+  type: article
+
+- authors: "Allen AEA, Payne MC, Cole DJ."
+  title: "Harmonic Force Constants for Molecular Mechanics Force Fields via Hessian Matrix Projection"
+  url: "https://doi.org/10.1021/acs.jctc.7b00785"
+  details: ". <em>Journal of Chemical Theory and Computation</em> 2018, <strong>14</strong>(1), 274-281."
+  year: 2018
+  type: article
+  theme: earlier-work
+
+- authors: "Cole DJ, Janecek M, Stokes JE, Rossmann M, Faver JC, McKenzie GJ, Venkitaraman AR, Hyvönen M, Spring DR, Huggins DJ, Jorgensen WL."
+  title: "Computationally-Guided Optimization of Small-Molecule Inhibitors of the Aurora A Kinase – TPX2 Protein-Protein Interaction"
+  url: "https://doi.org/10.1039/C7CC05379G"
+  details: ". <em>Chemical Communications</em> 2017, <strong>53</strong>(67), 9372-9375."
+  year: 2017
+  type: article
+
+- authors: "Joseph J, Baumann KN, Koehler P, Zuehlsdorff TJ, Cole DJ, Weber J, Bohndiek SE, Hernández-Ainsa S."
+  title: "Distance dependent photoacoustics revealed through DNA nanostructures"
+  url: "https://doi.org/10.1039/C7NR05353C"
+  details: ". <em>Nanoscale</em> 2017, <strong>9</strong>(42), 16193-16199."
+  year: 2017
+  type: article
+
+- authors: "Fokas AS, Cole DJ, Hine NDM, Wells SA, Payne MC, Chin AW."
+  title: "Evidence of Correlated Static Disorder in the Fenna–Matthews–Olson Complex"
+  url: "https://doi.org/10.1021/acs.jpclett.7b00669"
+  details: ". <em>Journal of Physical Chemistry Letters</em> 2017, <strong>8</strong>, 2350–2356."
+  year: 2017
+  type: article
+
+- authors: "Cole DJ, Hine NDM."
+  title: "Applications of Large-Scale Density Functional Theory in Biology"
+  url: "http://iopscience.iop.org/article/10.1088/0953-8984/28/39/393001/meta"
+  details: ". <em>Journal of Physics: Condensed Matter </em>2016, <strong>28</strong>(39), 393001."
+  year: 2016
+  type: article
+  theme: earlier-work
+
+- authors: "Cole DJ, Vilseck JZ, Tirado-Rives J, Payne MC, Jorgensen WL."
+  title: "Biomolecular Force Field Parameterization via Atoms-in-Molecular Electron Density Partitioning"
+  url: "http://pubs.acs.org/doi/abs/10.1021/acs.jctc.6b00027"
+  details: ". <em>Journal of Chemical Theory and Computation</em> 2016, <strong>12</strong>(5), 2312-2323."
+  year: 2016
+  type: article
+
+- authors: "Morgan SE, Cole DJ, Chin AW."
+  title: "Nonlinear network model analysis of vibrational energy transfer and localisation in the Fenna-Matthews-Olson complex"
+  url: "http://dx.doi.org/10.1038/srep36703"
+  details: ". <em>Scientific Reports</em> 2016, <strong>6</strong>, 36703."
+  year: 2016
+  type: article
+
+- authors: "Fokas AS, Cole DJ, Ahnert SE, Chin AW."
+  title: "Residue Geometry Networks: A Rigidity-Based Approach to the Amino Acid Network and Evolutionary Rate Analysis"
+  url: "http://dx.doi.org/10.1038/srep33213"
+  details: ". <em>Scientific Reports</em> 2016, <strong>6</strong>, 33213."
+  year: 2016
+  type: article
+
+- authors: "Cole DJ, Tirado-Rives J, Jorgensen WL."
+  title: "Molecular Dynamics and Monte Carlo Simulations for Protein-Ligand Binding and Inhibitor Design"
+  url: "http://dx.doi.org/10.1016/j.bbagen.2014.08.018"
+  details: ". <em>Biochimica et Biophysica Acta (BBA) General Subjects</em> 2015, <strong>1850</strong>(5), 966-971."
+  year: 2015
+  type: article
+
+- authors: "Fokas AS, Cole DJ, Chin AW."
+  title: "Constrained geometric dynamics of the Fenna–Matthews–Olson complex: the role of correlated motion in reducing uncertainty in excitation energy transfer"
+  url: "http://dx.doi.org/10.1007/s11120-014-0027-3"
+  details: ". <em>Photosynthesis Research</em> 2014, <strong>122</strong>(3), 275-292."
+  year: 2014
+  type: article
+
+- authors: "Belfield WJ, Cole DJ, Martin IL, Payne MC, Chau P-L."
+  title: "Constrained geometric simulation of the nicotinic acetylcholine receptor"
+  url: "http://dx.doi.org/10.1016/j.jmgm.2014.05.001"
+  details: ". <em>Journal of Molecular Graphics and Modelling</em> 2014, <strong>52</strong>, 1-10."
+  year: 2014
+  type: article
+
+- authors: "Cole DJ, Tirado-Rives J, Jorgensen WL."
+  title: "Enhanced Monte Carlo Sampling through Replica Exchange with Solute Tempering"
+  url: "http://pubs.acs.org/doi/abs/10.1021/ct400989x"
+  details: ".<em>Journal of Chemical Theory and Computation</em> 2014, <strong>10</strong>(2), 565-571."
+  year: 2014
+  type: article
+
+- authors: "Lee LP, Gabaldon Limas N, Cole DJ, Payne MC, Skylaris C-K, Manz TA."
+  title: "Expanding the Scope of Density Derived Electrostatic and Chemical Charge Partitioning to Thousands of Atoms"
+  url: "http://dx.doi.org/10.1021/ct500766v"
+  details: ". <em>Journal of Chemical Theory and Computation</em> 2014, <strong>10</strong>(12), 5377-5390."
+  year: 2014
+  type: article
+
+- authors: "Kozuska JL, Paulsen IM, Belfield WJ, Martin IL, Cole DJ, Holt A, Dunn SMJ."
+  title: "Impact of Intracellular Domain Flexibility upon Properties of Activated Human 5-HT<sub>3</sub> Receptors"
+  url: "http://dx.doi.org/10.1111/bph.12536"
+  details: ". <em>British Journal of Pharmacology</em> 2014, <strong>171</strong>(7), 1617-1628."
+  year: 2014
+  type: article
+
+- authors: "Lever G, Cole DJ, Lonsdale R, Ranaghan KE, Wales DJ, Mulholland AJ, Skylaris C-K, Payne MC."
+  title: "Large-Scale Density Functional Theory Transition State Searching in Enzymes"
+  url: "http://pubs.acs.org/doi/abs/10.1021/jz5018703"
+  details: ". <em>Journal of Physical Chemistry Letters</em> 2014, <strong>5</strong>(21), 3614-3619."
+  year: 2014
+  type: article
+
+- authors: "Weber C, Cole DJ, O’Regan DD, Payne MC."
+  title: "Renormalization of Myoglobin-ligand Binding Energetics by Quantum Many-body Effects"
+  url: "http://dx.doi.org/10.1073/pnas.1322966111"
+  details: ". <em>Proceedings of the National Academy of Sciences of the United States of America</em> 2014, <strong>111</strong>(16), 5790-5795."
+  year: 2014
+  type: article
+  theme: earlier-work
+
+- authors: "Lever G, Cole DJ, Hine NDM, Haynes PD, Payne MC."
+  title: "Electrostatic Considerations Affecting the Calculated HOMO-LUMO Gap in Protein Molecules"
+  url: "http://iopscience.iop.org/article/10.1088/0953-8984/25/15/152101/meta;jsessionid=1325F6C21112C9117D36DB8B79E8BFED.c2.iopscience.cld.iop.org"
+  details: ". <em>Journal of Physics: Condensed Matter</em> 2013, <strong>25</strong>(15)."
+  year: 2013
+  type: article
+
+- authors: "Lee LP, Cole DJ, Payne MC, Skylaris C-K."
+  title: "Natural Bond Orbital Analysis in the ONETEP Code: Applications to Large Protein Systems"
+  url: "http://onlinelibrary.wiley.com/doi/10.1002/jcc.23150/abstract"
+  details: ". <em>Journal of Computational Chemistry</em> 2013, <strong>34</strong>(6), 429-444."
+  year: 2013
+  type: article
+
+- authors: "Lee LP, Cole DJ, Skylaris C-K, Jorgensen WL, Payne MC."
+  title: "Polarized Protein-Specific Charges from Atoms-in-Molecule Electron Density Partitioning"
+  url: "http://pubs.acs.org/doi/abs/10.1021/ct400279d"
+  details: ". <em>Journal of Chemical Theory and Computation</em> 2013, <strong>9</strong>(7), 2981-2991."
+  year: 2013
+  type: article
+
+- authors: "Cole DJ, Chin AW, Hine NDM, Haynes PD, Payne MC."
+  title: "Toward Ab Initio Optical Spectroscopy of the Fenna-Matthews-Olson Complex"
+  url: "http://dx.doi.org/10.1021/jz402000c"
+  details: ". <em>Journal of Physical Chemistry Letters</em> 2013, <strong>4</strong>(24), 4206-4212."
+  year: 2013
+  type: article
+
+- authors: "Cole DJ, O’Regan DD, Payne MC."
+  title: "Ligand Discrimination in Myoglobin from Linear-Scaling DFT+<em>U</em>"
+  url: "http://pubs.acs.org/doi/abs/10.1021/jz3004188"
+  details: ". <em>Journal of Physical Chemistry Letters</em> 2012, <strong>3</strong>(11), 1448-1452."
+  year: 2012
+  type: article
+
+- authors: "Cole DJ, Rajendra E, Roberts-Thomson M, Hardwick B, McKenzie GJ, Payne MC, Venkitaraman AR, Skylaris C-K."
+  title: "Interrogation of the Protein-Protein Interactions between Human BRCA2 BRC Repeats and RAD51 Reveals Atomistic Determinants of Affinity"
+  url: "http://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1002096"
+  details: ". <em>PLOS Computational Biology</em> 2011, <strong>7</strong>:e1002096."
+  year: 2011
+  type: article
+
+- authors: "Cole DJ, Ang PK, Loh KP."
+  title: "Ion Adsorption at the Graphene/Electrolyte Interface"
+  url: "http://pubs.acs.org/doi/abs/10.1021/jz200765z"
+  details: ". <em>Journal of Physical Chemistry Letters</em> 2011, <strong>2</strong>(14), 1799-1803."
+  year: 2011
+  type: article
+
+- authors: "Cole DJ, Skylaris C-K, Rajendra E, Venkitaraman AR, Payne MC."
+  title: "Protein-protein Interactions form Linear-scaling First-principles Quantum-mechanical Calculations"
+  url: "http://dx.doi.org/10.1209/0295-5075/91/37004"
+  details: ". <em>Europhysics Letters Association</em> 2010, <strong>91</strong>(3)."
+  year: 2010
+  type: article
+
+- authors: "Kubair DV, Cole DJ, Colombi-Ciacchi L, Spearing SM."
+  title: "Multiscale Mechanics Modeling of Direct Silicon Wafer Bonding"
+  url: "http://www.sciencedirect.com/science/article/pii/S1359646209001560"
+  details: ".<em>Scripta Materialia</em> 2009, <strong>60</strong>(12), 1125-1128."
+  year: 2009
+  type: article
+
+- authors: "Cole DJ, Payne MC, Ciacchi LC."
+  title: "Water Structuring and Collagen Adsorption at Hydrophilic and Hydrophobic Silicon Surfaces"
+  url: "http://pubs.rsc.org/en/Content/ArticleLanding/2009/CP/b816125a#!divAbstract"
+  details: ". <em>Physical Chemistry Chemical Physics</em> 2009, <strong>11</strong>, 11395-11399."
+  year: 2009
+  type: article
+
+- authors: "Colombi-Ciacchi L, Cole DJ, Payne MC, Gumbsch P."
+  title: "Stress-Driven Oxidation Chemistry of Wet Silicon Surfaces"
+  url: "http://pubs.acs.org/doi/abs/10.1021/jp804078n"
+  details: ". <em>Journal of Physical Chemistry</em> 2008, <strong>112</strong>(32), 12077-12080."
+  year: 2008
+  type: article
+
+- authors: "Cole DJ, Payne MC, Csanyi G, Spearing SM, Colombi-Ciacchi L."
+  title: "Development of a classical force field for the oxidized Si surface: Application to Hydrophilic Wafer Bonding"
+  url: "http://dx.doi.org/10.1063/1.2799196"
+  details: ". <em>Journal of Chemical Physics</em> 2007, <strong>127</strong>(20), 204704."
+  year: 2007
+  type: article
+
+- authors: "Cole DJ, Payne MC, Colombi-Ciacchi L."
+  title: "Stress Development and Impurtity Segregation During Oxidation of the Si(1 0 0) Surface"
+  url: "http://www.sciencedirect.com/science/article/pii/S0039602807008291"
+  details: ". <em>Surface Science</em> 2007, <strong>601</strong>(21), 4888-4898."
+  year: 2007
+  type: article

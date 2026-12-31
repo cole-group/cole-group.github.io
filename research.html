@@ -1,0 +1,55 @@
+---
+layout: page
+title: Research
+permalink: /research/
+description: Open force fields, machine learning potentials and computer-aided drug design in the Cole Group.
+---
+<p class="lead">We develop better models of the structure, interactions and dynamics of molecules, and use them to design pharmaceutical molecules.</p>
+
+<div class="theme" id="open-force-fields">
+<h2>Open force fields</h2>
+<div class="split"><div>
+<p>Simulations used in drug discovery are only as good as the force field behind them. We work with the <a href="https://openforcefield.org">Open Force Field Initiative</a>, and the wider <a href="https://omsf.io">Open Molecular Software Foundation</a>, to make force fields more accurate and easier to use.</p>
+<p>We contribute to the Sage force fields, and led the development of OpenFF-BespokeFit, which fits torsion parameters to individual molecules. Our latest package, <a href="https://github.com/cole-group/presto">presto</a>, trains bespoke force fields against machine learning potentials.</p>
+</div><img src="/assets/img/bespokefit.jpg" alt="A parent molecule and the fragment used to fit its central torsion"></div>
+{% include key-papers.html theme="open-force-fields" %}
+</div>
+
+<div class="theme" id="machine-learning">
+<h2>Machine learning potentials</h2>
+<div class="split"><div>
+<p>Machine learning potentials approach the accuracy of quantum mechanics at a fraction of the cost. With the <a href="https://www.eng.cam.ac.uk/profiles/gc121">Csányi group</a>, we co-develop MACE-OFF, a transferable machine learning force field for organic molecules.</p>
+<p>We also combine machine learning with classical models: neural network charges, developed with <a href="https://www.kuano.ai">Kuano</a> through a <a href="https://iuk-ktp.org.uk">Knowledge Transfer Partnership</a>, and better ways to embed a machine learning region in a classical simulation.</p>
+</div>{% include movie.html file="mace" alt="Animation of a small organic molecule moving" %}</div>
+{% include key-papers.html theme="machine-learning" %}
+</div>
+
+<div class="theme" id="drug-design">
+<h2>Computer-aided drug design</h2>
+<div class="split"><div>
+<p>Improving how strongly a molecule binds to its protein target is a central goal of drug discovery. We develop automated workflows that build molecules in binding pockets, predict their poses and calculate their binding free energies.</p>
+<p>We test these methods in community blind challenges, including a search for inhibitors of the <a href="/2024/09/10/cache.html">SARS-CoV-2 NSP13 helicase</a>, and apply them with the Newcastle University Centres for <a href="https://www.ncl.ac.uk/cancer/">Cancer</a> and <a href="https://www.ncl.ac.uk/rare-diseases/">Rare Disease</a>.</p>
+</div><img src="/assets/img/binding-pocket.jpg" alt="A small molecule in the binding pocket of a protein surface"></div>
+{% include key-papers.html theme="drug-design" %}
+</div>
+
+<div class="theme" id="earlier-work">
+<h2>Earlier work</h2>
+<div class="split"><div>
+<p>Our first force fields were derived directly from quantum mechanics. This led to the modified Seminario method for bond and angle parameters, now used by Open Force Field, and to the QUBEKit software.</p>
+<p>We have also used linear-scaling density functional theory to study systems of thousands of atoms, including enzymes, metalloproteins and photosynthetic light-harvesting complexes.</p>
+</div><img src="/assets/img/dft.jpg" alt="Electronic structure calculation on a protein"></div>
+{% include key-papers.html theme="earlier-work" %}
+</div>
+
+<div class="theme" id="funding">
+<h2>Funding</h2>
+<ul class="rows" style="margin-top:16px">
+<li><span>2027–2030</span><div>EPSRC-DFG: Next-generation protein force fields using ML-augmented Open Force Field workflows</div></li>
+<li><span>2020–2027</span><div>UKRI Future Leaders Fellowship: Next generation atomistic modelling for medicinal chemistry and biology</div></li>
+<li><span>2024–2026</span><div>MRC: Hit expansion of allosteric GALK1 inhibitors for galactosemia (led by Wyatt Yue)</div></li>
+<li><span>2022–2026</span><div>EPSRC Software for Research Communities: Supporting the OpenMM community-led development of next-generation condensed matter modelling software (led by Julien Michel)</div></li>
+<li><span>2023–2024</span><div>Innovate UK Knowledge Transfer Partnership with Kuano</div></li>
+<li><span>2023–2024</span><div>UKRI ExCALIBUR, ExaBioSim: Establishing the accessible computational regimes for biomolecular simulations at exascale (led by Sarah Harris)</div></li>
+</ul>
+</div>

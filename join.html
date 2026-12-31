@@ -1,0 +1,28 @@
+---
+layout: page
+title: Join us
+permalink: /join/
+description: Vacancies and contact details for the Cole Group at Newcastle University.
+---
+<h2>Postdoctoral positions</h2>
+{% for v in site.data.vacancies %}<div class="vacancy prose" data-closes="{{ v.closes | date: '%Y-%m-%d' }}">
+<h3><a href="{{ v.url }}">{{ v.title }}</a></h3>
+<p>{{ v.text }}</p>
+<p><b>Closing date: {{ v.closes | date: '%-d %B %Y' }}</b></p>
+</div>
+{% endfor %}
+<p id="no-vacancies" hidden>We do not currently have any open funded postdoctoral positions.</p>
+<h2>PhD positions</h2>
+<p>We do not currently have any open funded PhD positions.</p>
+<h2>Fellowships</h2>
+<div class="prose"><p>I am always happy to discuss informal enquiries and the development of fellowship applications. These funders may be helpful:</p>
+<ul>
+<li><a href="https://www.epsrc.ac.uk/skills/fellows/">EPSRC</a></li>
+<li><a href="http://ec.europa.eu/research/mariecurieactions/">Marie Curie</a></li>
+<li><a href="https://royalsociety.org/grants-schemes-awards/grants/">Royal Society</a></li>
+<li><a href="https://royalsociety.org/grants-schemes-awards/grants/newton-international/">Newton International Fellowships</a></li>
+<li><a href="https://www.leverhulme.ac.uk">Leverhulme Trust</a></li>
+</ul></div>
+<h2>Contact</h2>
+<p>Dr Daniel Cole, <a href="mailto:daniel.cole@ncl.ac.uk">daniel.cole@ncl.ac.uk</a></p>
+<p>Bedson Building, School of Natural and Environmental Sciences,<br>Newcastle University, Newcastle upon Tyne NE1 7RU, United Kingdom</p>

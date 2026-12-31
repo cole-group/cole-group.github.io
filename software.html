@@ -1,0 +1,20 @@
+---
+layout: page
+title: Software
+permalink: /software/
+description: Open-source software for force fields and drug design from the Cole Group.
+---
+<p class="lead">Our software is open source. The full list is on our <a href="https://github.com/cole-group">GitHub page</a>.</p>
+<h2>Developed in our group</h2>
+{% for s in site.data.software %}{% if s.group == 'ours' %}<div class="tool">
+<div><h3><a href="{{ s.url }}">{{ s.name }}</a></h3>{{ s.text | markdownify }}{% if s.developers %}<p class="role">Lead developer{% if s.developers contains ', ' %}s{% endif %}: {{ s.developers }}</p>{% endif %}{% if s.docs %}<p><a href="{{ s.docs }}">Documentation</a></p>{% endif %}</div>
+{% if s.image %}<img src="/assets/img/{{ s.image }}" alt="{{ s.alt }}">{% endif %}
+</div>
+{% endif %}{% endfor %}
+<h2>With collaborators</h2>
+<p>Packages we contribute to or use in our research.</p>
+<ul class="rows" style="margin-top:16px">
+{% for s in site.data.software %}{% if s.group == 'collaboration' %}<li><b><a href="{{ s.url }}">{{ s.name }}</a></b><div>{{ s.text }}</div></li>
+{% endif %}{% endfor %}</ul>
+<h2>Learn to use it</h2>
+<p>Our <a href="https://github.com/openforcefield/ccpbiosim-2025">CCPBioSim training week tutorial</a> covers the main ideas of force field assignment. We also have a <a href="https://www.youtube.com/watch?v=xQ8pnYcmWSU">recorded software workshop</a> and a list of <a href="/2021/12/14/training-and-software.html">training resources</a>.</p>
